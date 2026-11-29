@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seal SMP | Minecraft survival server</title>
+<meta name="description" content="Seal SMP is an economy survival server for Java and Bedrock. Copy the IP and join.">
+<meta property="og:title" content="Seal SMP">
+<meta property="og:description" content="Economy survival for Java and Bedrock.">
+<meta property="og:image" content="img/cover.jpg">
+<meta name="theme-color" content="#070d1c">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1 class="sr">Seal SMP</h1>
+
+  <section class="grid">
+    <div class="left">
+      <div class="tile logo"><img src="img/icon.png" alt="A crowned seal on an ice floe" width="512" height="512"></div>
+      <button class="tile ip" data-copy="play.dogblip.site">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8V4h12v12h-4M4 8h12v12H4z"/></svg>
+        <span class="txt">play.dogblip.site</span>
+      </button>
+    </div>
+    <a class="tile pic cover" href="#join">
+      <img src="img/cover.jpg" alt="Seal SMP" width="1920" height="1080">
+      <span class="status" id="status" role="status" data-state="checking">Checking status…</span>
+      <span class="btn">Join now</span>
+    </a>
+    <button class="tile bedrock" data-copy="woody-uptown.tun.ply.gg">
+      <small>Bedrock</small>
+      <b class="txt">woody-uptown.tun.ply.gg</b>
+      <small>Port <b>19132</b> &middot; click to copy</small>
+    </button>
+    <a class="tile discord" id="discord" hidden rel="noopener" target="_blank"><b>Discord</b><small>Join the community</small></a>
+  </section>
+
+  <section id="join">
+    <h2>How to join</h2>
+    <div class="two">
+      <div class="card">
+        <h3>Java Edition</h3>
+        <ol>
+          <li>Open Minecraft <b>1.21.11</b> and click <b>Multiplayer</b>.</li>
+          <li>Click <b>Add Server</b>.</li>
+          <li>Paste the address. Leave the port off.</li>
+        </ol>
+        <button class="copy" data-copy="play.dogblip.site"><span class="txt">play.dogblip.site</span></button>
+      </div>
+      <div class="card">
+        <h3>Bedrock Edition</h3>
+        <ol>
+          <li>Open <b>Play</b>, then <b>Servers</b>.</li>
+          <li>Click <b>Add Server</b>.</li>
+          <li>Paste the address and set the port to <b>19132</b>.</li>
+        </ol>
+        <button class="copy" data-copy="woody-uptown.tun.ply.gg"><span class="txt">woody-uptown.tun.ply.gg</span></button>
+        <button class="copy" data-copy="19132"><span class="txt">19132</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranks">
+    <h2>Ranks</h2>
+    <div class="scroll"><table>
+      <thead><tr><th></th><th>Seal<i>+</i></th><th>Seal<i>++</i></th><th>Seal<i>+++</i></th><th class="media">📹 Media</th></tr></thead>
+      <tbody>
+        <tr><th>Homes</th><td>9</td><td>27</td><td>90</td><td>90</td></tr>
+        <tr><th>Auction slots</th><td>45</td><td>90</td><td>90</td><td>90</td></tr>
+        <tr><th>Order slots</th><td>45</td><td>90</td><td>90</td><td>90</td></tr>
+        <tr><th>Name in chat</th><td>you<i>+</i></td><td>you<i>++</i></td><td>you<i>+++</i></td><td><span class="media">📹</span> you</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+</main>
+<footer>
+  <b>Seal SMP</b>
+  <span>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="site.js"></script>
+</body>
+</html>
